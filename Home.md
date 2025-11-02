@@ -21,7 +21,7 @@ Using OSGeo4W Shell (Windows)
 ```
 pip install open-geodata-api
 ```
-**OR**
+*OR*<br>
 From QGIS Python Console
 
 ```
