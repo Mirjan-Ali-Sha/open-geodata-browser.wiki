@@ -23,6 +23,11 @@ import subprocess
 import sys
 subprocess.check_call([sys.executable, "-m", "pip", "install", "open-geodata-api"])
 ```
+OR
+```
+from pip._internal.main import main as pip_main
+result = pip_main(['install', '--user', '--upgrade', 'open-geodata-api'])
+```
 
 ### Plugin Installation
 
