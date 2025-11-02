@@ -18,12 +18,7 @@ Browse and access satellite imagery from multiple STAC providers directly in QGI
 Install Open-Geodata-API in your QGIS Python environment:
 
 From QGIS Python Console
-```
-import subprocess
-import sys
-subprocess.check_call([sys.executable, "-m", "pip", "install", "open-geodata-api"])
-```
-OR
+
 ```
 from pip._internal.main import main as pip_main
 result = pip_main(['install', '--user', '--upgrade', 'open-geodata-api'])
