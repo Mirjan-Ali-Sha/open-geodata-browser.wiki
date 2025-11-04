@@ -19,14 +19,14 @@
 <div align="center">
 
 ### Installation Guide
-<img src="assets/Installation.gif" width="600" alt="Installation Tutorial"/>
+<img src="https://github.com/Mirjan-Ali-Sha/open-geodata-browser/blob/main/assets/Installation.gif" width="600" alt="Installation Tutorial"/>
 
 *Learn how to install dependencies and set up the plugin*
 
 ---
 
 ### Download Imagery Tutorial
-<img src="assets/Imagery_Download.gif" width="600" alt="Download Tutorial"/>
+<img src="https://github.com/Mirjan-Ali-Sha/open-geodata-browser/blob/main/assets/Imagery_Download.gif" width="600" alt="Download Tutorial"/>
 
 *Discover how to search, filter, and download satellite imagery*
 
