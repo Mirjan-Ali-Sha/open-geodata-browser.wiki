@@ -90,7 +90,7 @@ pip install open-geodata-api
 ## 🚀 Quick Start
 
 ### 1. Open the Browser
-- **Raster** → **Open Geodata Browser**
+- **Raster** → **MAS Raster Processing** → **Open Geodata Browser**
 - Or click the toolbar icon 🌐
 
 ### 2. Select STAC Provider
